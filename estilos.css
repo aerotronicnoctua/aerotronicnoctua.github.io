@@ -127,7 +127,7 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
 }
 .hero-texto { align-self: center; padding-bottom: 2rem; }
 .hero h1 {
-  font-size: clamp(3.2rem, 10vw, 8rem);
+  font-size: clamp(2.6rem, 6.2vw, 6.4rem);
   font-weight: 900;
   font-stretch: 125%;
   line-height: .88;
