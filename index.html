@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aerotronic Noctua | Cohetería experimental FES Aragón, UNAM</title>
+  <meta name="description" content="Aerotronic Noctua es el equipo de cohetería experimental de la FES Aragón, UNAM. Primer lugar en Presentación de Proyecto en ENMICE 2025. Proyecto actual: Ignis II.">
+  <link rel="icon" href="img/logos/noctua.svg" type="image/svg+xml">
+  <meta property="og:title" content="Aerotronic Noctua">
+  <meta property="og:description" content="Equipo de cohetería experimental de la FES Aragón, UNAM.">
+  <meta property="og:image" content="img/enmice-grupo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio">
+    <img src="img/logos/noctua.svg" alt="" width="40" height="40">
+    <span>Aerotronic Noctua</span>
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#proyecto">Ignis II</a>
+    <a href="#logros">Logros</a>
+    <a href="#bitacora">Bitácora</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#patrocina">Patrocina</a>
+    <a class="nav-boton" href="#unete">Únete</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+  <!-- ============ INICIO ============ -->
+  <section class="hero" id="inicio">
+    <div class="hero-texto">
+      <h1>Aerotronic<br>Noctua</h1>
+      <!-- EDITAR: frase principal del equipo -->
+      <p class="hero-lema">El primer equipo de cohetería experimental de la FES Aragón, UNAM. Diseñamos, fabricamos y lanzamos nuestros propios cohetes.</p>
+      <div class="botones">
+        <a class="boton boton-solido" href="#proyecto">Conoce Ignis II</a>
+        <a class="boton boton-linea" href="#patrocina">Apoya al equipo</a>
+      </div>
+      <p class="hero-premio">
+        <img src="img/logos/buho.svg" alt="" width="44" height="25">
+        Primer lugar en Presentación de Proyecto, ENMICE 2025
+      </p>
+    </div>
+
+    <figure class="hero-cohete" aria-label="Corte de Ignis II junto a una escala de altitud con la meta de apogeo">
+      <div class="regla" aria-hidden="true">
+        <span style="--h:100%">1000 m</span>
+        <span style="--h:75%">750 m</span>
+        <span style="--h:50%">500 m</span>
+        <span style="--h:25%">250 m</span>
+        <span style="--h:0%">0 m</span>
+        <div class="banda"><b>850 m</b><small>± 100 m</small></div>
+      </div>
+      <img class="cohete" src="img/ignis2-corte.png" alt="Vista en corte de Ignis II: ojiva, telemetría, recuperación, motor y aletas" width="315" height="1600">
+      <figcaption>Ignis II, meta de apogeo</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ PROYECTO ============ -->
+  <section class="proyecto" id="proyecto">
+    <div class="ancho">
+      <div class="proyecto-cabeza">
+        <h2>Ignis II</h2>
+        <p class="mision">Nuestro proyecto actual: un cohete de propelente sólido diseñado para llegar a <strong>850 m de apogeo, con un error máximo de 100 m</strong>, y el primero manufacturado dentro de la facultad.</p>
+      </div>
+
+      <dl class="datos">
+        <div><dt>Impulso total</dt><dd>1277 N·s</dd></div>
+        <div><dt>Empuje máximo</dt><dd>789 N</dd></div>
+        <div><dt>Tiempo de quemado</dt><dd>2.4 s</dd></div>
+        <div><dt>Propelente KNSB</dt><dd>969 g</dd></div>
+        <div><dt>Altura</dt><dd>135 cm</dd></div>
+        <div><dt>Diámetro</dt><dd>11.1 cm</dd></div>
+      </dl>
+
+      <div class="sistemas">
+        <article class="sistema">
+          <img src="img/motor.png" alt="Render del motor de Ignis II" width="183" height="1000" loading="lazy">
+          <div>
+            <h3>Motor</h3>
+            <p>Motor de propelente sólido KNSB diseñado y maquinado por el equipo, validado con simulación de flujo en la tobera.</p>
+          </div>
+        </article>
+        <article class="sistema">
+          <img src="img/recuperacion.png" alt="Render del mecanismo de recuperación" width="149" height="770" loading="lazy">
+          <div>
+            <h3>Recuperación</h3>
+            <p>Mecanismo redundante mecánico-neumático. Se activa 5 s después del apogeo, al detectar el cambio de sentido en la velocidad y la aceleración, o por altitud.</p>
+          </div>
+        </article>
+        <article class="sistema">
+          <img src="img/telemetria.png" alt="Render del módulo de telemetría" width="219" height="800" loading="lazy">
+          <div>
+            <h3>Telemetría</h3>
+            <p>Sensores conectados a una ESP32 que transmiten por LoRa a la estación terrena, con protocolos de activación remota, kill switch si el motor no enciende y caja negra.</p>
+          </div>
+        </article>
+        <article class="sistema sistema-texto">
+          <div>
+            <h3>Estructura</h3>
+            <p>Ojiva elíptica de fineza 2, fuselaje de 11.1 cm de diámetro externo y aletas clipped delta (Cr 18 cm, Ct 7 cm, h 11 cm) con un margen de estabilidad de 1.92 calibres.</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="infografia"><a href="img/infografia-ignis2.jpg" target="_blank" rel="noopener">Ver la infografía completa del diseño preliminar</a></p>
+    </div>
+  </section>
+
+  <!-- ============ LOGROS ============ -->
+  <section class="logros" id="logros">
+    <div class="ancho">
+      <h2>Logros</h2>
+
+      <article class="logro logro-principal">
+        <div class="logro-fotos">
+          <img class="f-grande" src="img/enmice-grupo.jpg" alt="El equipo con su reconocimiento en la Laguna de Sayula, Jalisco" width="1280" height="960" loading="lazy">
+          <img class="f-chica" src="img/enmice-trofeo.jpg" alt="Trofeo de primer lugar de ENMICE 2025" width="900" height="1200" loading="lazy">
+          <img class="f-chica" src="img/enmice-reconocimiento.jpg" alt="Reconocimiento al primer lugar en Presentación de Proyecto" width="1200" height="900" loading="lazy">
+        </div>
+        <div class="logro-texto">
+          <p class="logro-lugar">1<sup>er</sup> lugar</p>
+          <h3>Presentación de Proyecto, ENMICE 2025</h3>
+          <p>En el Encuentro Mexicano de Ingeniería en Cohetería Experimental, celebrado del 18 al 21 de noviembre de 2025 en Zapopan y la Laguna de Sayula, Jalisco, ganamos el primer lugar de la categoría con <strong>Ignis I</strong>, nuestro primer cohete.</p>
+          <p><a href="img/enmice-diploma.jpg" target="_blank" rel="noopener">Ver el reconocimiento</a></p>
+        </div>
+      </article>
+
+      <article class="logro logro-secundario">
+        <img src="img/escuderias-equipo.jpg" alt="Integrantes de Aerotronic Noctua en Ciudad Universitaria" width="1600" height="1200" loading="lazy">
+        <div>
+          <h3>Primer Encuentro de Escuderías y Capítulos Estudiantiles 2026</h3>
+          <p>La Facultad de Ingeniería de la UNAM nos otorgó un agradecimiento por nuestra participación en el encuentro, en Ciudad Universitaria, el 19 de mayo de 2026.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ BITÁCORA ============ -->
+  <!-- Las entradas se editan en el archivo bitacora.js, no aquí. -->
+  <section class="bitacora" id="bitacora">
+    <div class="ancho">
+      <h2>Bitácora</h2>
+      <p class="intro">Los avances del equipo, del más reciente al más antiguo.</p>
+      <ol class="linea" id="lista-bitacora"></ol>
+    </div>
+  </section>
+
+  <!-- ============ EQUIPO ============ -->
+  <section class="equipo" id="equipo">
+    <div class="ancho equipo-rejilla">
+      <img src="img/taller-torno.jpg" alt="Integrantes del equipo trabajando en el taller de la facultad" width="1600" height="1200" loading="lazy">
+      <div>
+        <h2>El equipo</h2>
+        <!-- EDITAR: cómo se describe el equipo -->
+        <p>Somos estudiantes de ingeniería de la FES Aragón que aprendemos haciendo: cada pieza de nuestros cohetes se diseña, simula y fabrica dentro del equipo.</p>
+        <!-- EDITAR: áreas reales del equipo (y nombres si quieren) -->
+        <ul class="areas">
+          <li>Propulsión</li>
+          <li>Estructuras y aerodinámica</li>
+          <li>Recuperación</li>
+          <li>Aviónica y telemetría</li>
+          <li>Simulación</li>
+          <li>Administración y difusión</li>
+        </ul>
+        <p class="pendiente">Por confirmar: áreas del equipo y número de integrantes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PATROCINA ============ -->
+  <section class="patrocina" id="patrocina">
+    <div class="ancho">
+      <h2>Patrocina a Aerotronic Noctua</h2>
+      <p class="intro">Somos un equipo de universidad pública y cada cohete depende de quienes creen en el proyecto. Buscamos a nuestros primeros aliados.</p>
+
+      <div class="apoyos">
+        <div>
+          <h3>Aportación económica</h3>
+          <p>Para materiales, propelente, pruebas de motor y viajes a competencias.</p>
+        </div>
+        <div>
+          <h3>Material y componentes</h3>
+          <p>Aluminio, fibra de vidrio, electrónica, paracaídas o herramientas.</p>
+        </div>
+        <div>
+          <h3>Maquinado y servicios</h3>
+          <p>Horas de torno o CNC, impresión 3D, pintura o asesoría técnica.</p>
+        </div>
+      </div>
+
+      <div class="beneficios">
+        <h3>Lo que recibe tu empresa</h3>
+        <ul>
+          <li>Tu logo en el cohete, en este sitio y en el uniforme del equipo.</li>
+          <li>Menciones en nuestras redes y en cada avance que publicamos.</li>
+          <li>Contacto directo con estudiantes de ingeniería con experiencia práctica.</li>
+        </ul>
+        <a class="boton boton-solido" href="mailto:aerotronic.noctua@gmail.com?subject=Patrocinio%20Aerotronic%20Noctua">Escríbenos para patrocinar</a>
+        <p class="correo">aerotronic.noctua@gmail.com</p>
+      </div>
+
+      <div class="aliados">
+        <h3>Con el apoyo de</h3>
+        <img class="aliado" src="img/logos/solidworks.png" alt="SOLIDWORKS" width="790" height="147" loading="lazy">
+        <p class="aliado-nota">Patrocinio de software para equipos estudiantiles</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ÚNETE ============ -->
+  <section class="unete" id="unete">
+    <div class="ancho unete-rejilla">
+      <div>
+        <h2>Únete al equipo</h2>
+        <p>No necesitas experiencia en cohetería. Si estudias en la FES Aragón y quieres aprender a diseñar, fabricar y lanzar cohetes, hay un lugar para ti.</p>
+        <!-- EDITAR: cuando exista el Google Form, cambiar este botón por el enlace del formulario -->
+        <a class="boton boton-claro" href="mailto:aerotronic.noctua@gmail.com?subject=Quiero%20unirme%20a%20Aerotronic%20Noctua">Escríbenos para unirte</a>
+        <p class="correo">aerotronic.noctua@gmail.com</p>
+      </div>
+      <div class="redes">
+        <h3>Síguenos</h3>
+        <!-- Para agregar otra red, copia una línea <li> y cambia el enlace -->
+        <ul>
+          <li><a href="https://www.instagram.com/aero.noctua/" target="_blank" rel="noopener">Instagram: @aero.noctua</a></li>
+          <li><a href="https://www.linkedin.com/in/aerotronic-noctua-2bb969438/" target="_blank" rel="noopener">LinkedIn: Aerotronic Noctua</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="ancho pie-rejilla">
+    <img class="pie-logo" src="img/logos/noctua-blanco.svg" alt="Logo de Aerotronic Noctua" width="72" height="72">
+    <p>Aerotronic Noctua<br>Equipo de cohetería experimental<br>FES Aragón, UNAM</p>
+    <p class="pie-contacto"><a href="mailto:aerotronic.noctua@gmail.com">aerotronic.noctua@gmail.com</a><br><a href="https://www.instagram.com/aero.noctua/" target="_blank" rel="noopener">Instagram</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/aerotronic-noctua-2bb969438/" target="_blank" rel="noopener">LinkedIn</a></p>
+    <div class="pie-inst">
+      <img src="img/logos/unam.svg" alt="UNAM" width="56" height="59">
+      <img src="img/logos/fes-aragon.svg" alt="FES Aragón" width="56" height="56">
+    </div>
+  </div>
+</footer>
+
+<script src="bitacora.js"></script>
+<script>
+  // Dibuja la bitácora a partir de bitacora.js
+  (function () {
+    var lista = document.getElementById('lista-bitacora');
+    if (!lista || typeof BITACORA === 'undefined') return;
+    BITACORA.forEach(function (e) {
+      var li = document.createElement('li');
+      var fecha = document.createElement('p');
+      fecha.className = 'fecha' + (e.fecha ? '' : ' sin-fecha');
+      fecha.textContent = e.fecha || 'Fecha por confirmar';
+      var cuerpo = document.createElement('div');
+      cuerpo.className = 'entrada';
+      var h = document.createElement('h3');
+      h.textContent = e.titulo;
+      var p = document.createElement('p');
+      p.textContent = e.texto;
+      cuerpo.appendChild(h);
+      cuerpo.appendChild(p);
+      li.appendChild(fecha);
+      li.appendChild(cuerpo);
+      if (e.foto) {
+        var img = document.createElement('img');
+        img.src = e.foto;
+        img.alt = e.pie || '';
+        img.loading = 'lazy';
+        li.appendChild(img);
+      }
+      lista.appendChild(li);
+    });
+  })();
+</script>
+</body>
+</html>
